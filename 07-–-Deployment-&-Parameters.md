@@ -10,11 +10,9 @@ Support Dev → Test → Prod promotion.
 
 - Stage‑specific logic for:
 
-> * Ticker selection
-
-> * Date ranges
-
-> * Lakehouse connections
+   * Ticker selection
+   * Date ranges
+   * Lakehouse connections
 
 * Deployment Pipeline
 Compare notebooks
