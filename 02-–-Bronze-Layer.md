@@ -1,6 +1,6 @@
 ### 2.1 Minute Ingestion (01_fetch_minute_stock_data)
 
-## Purpose
+**Purpose**
 
 Fetch 1‑minute intraday stock data for selected tickers and load it into the Bronze Delta table.
 
