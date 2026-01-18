@@ -10,7 +10,7 @@ Support Dev → Test → Prod promotion.
 
 - Stage‑specific logic for:
 
-> Ticker selection
+> * Ticker selection
 
 > * Date ranges
 
