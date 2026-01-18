@@ -14,11 +14,12 @@ Support Dev → Test → Prod promotion.
    * Date ranges
    * Lakehouse connections
 
-* Deployment Pipeline
-Compare notebooks
+**Deployment Pipeline**
 
-Promote changes
+- Compare notebooks
 
-Validate differences
+- Promote changes
 
-Deploy to next stage
+- Validate differences
+
+- Deploy to next stage
