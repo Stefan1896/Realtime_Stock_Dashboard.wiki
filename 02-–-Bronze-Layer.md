@@ -4,7 +4,7 @@
 
 Fetch 1‑minute intraday stock data for selected tickers and load it into the Bronze Delta table.
 
-## Key Features
+**Key Features**
 
 - Multi‑ticker ingestion via yfinance
 
@@ -14,17 +14,17 @@ Fetch 1‑minute intraday stock data for selected tickers and load it into the B
 
 - Stage‑aware ticker selection (Dev/Test/Prod)
 
-## Output
+**Output**
 
 bronze_stock_minutes (Delta)
 
-# 2.2 Daily Ingestion (02_fetch_daily_stock_data)
+### 2.2 Daily Ingestion (02_fetch_daily_stock_data)
 
-## Purpose
+**Purpose**
 
 Load daily historical stock data from 2011 onward.
 
-## Key Features
+**Key Features**
 
 - Stage‑based date range selection
 
@@ -34,6 +34,6 @@ Load daily historical stock data from 2011 onward.
 
 - Consistent schema across tickers
 
-## Output
+**Output**
 
 bronze_stock_daily (Delta)
