@@ -1,4 +1,4 @@
-Lakehouse Architecture
+### Lakehouse Architecture
 
 The solution follows a classic Bronze → Silver → Gold Lakehouse pattern:
 
@@ -23,7 +23,7 @@ Automated checks across all layers.
 - Dashboard  
 Direct Lake semantic model powering near real‑time visuals.
 
-## High‑Level Flow
+### High‑Level Flow
 
 ```mermaid
 flowchart TD
