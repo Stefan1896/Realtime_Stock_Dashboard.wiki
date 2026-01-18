@@ -1,4 +1,4 @@
-# 2.1 Minute Ingestion (01_fetch_minute_stock_data)
+### 2.1 Minute Ingestion (01_fetch_minute_stock_data)
 
 ## Purpose
 
