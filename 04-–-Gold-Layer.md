@@ -7,7 +7,6 @@ Compute daily technical indicators.
 **Indicators Included**
 
 - SMA (10, 20, 50, 200)
-
 - EMA (12, 26)
 
 - MACD, Signal, Histogram
