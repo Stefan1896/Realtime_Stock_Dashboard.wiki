@@ -5,16 +5,16 @@ This Wiki provides a deep technical overview of the architecture, pipelines, tra
 
 ### Contents ###
 
-- **Architecture Overview**
+- Architecture Overview
 
-- **Bronze, Silver, and Gold Layer Documentation**
+- Bronze, Silver, and Gold Layer Documentation
 
-- **Dimension Tables**
+- Dimension Tables
 
-- **Data Quality Framework**
+- Data Quality Framework
 
-- **Deployment Flow (Dev → Test → Prod)**
+- Deployment Flow (Dev → Test → Prod)
 
-- **Power BI Dashboard & Semantic Model**
+- Power BI Dashboard & Semantic Model
 
 This Wiki is designed to be both technically rigorous and easy to navigate, reflecting real‑world engineering documentation standards.
