@@ -1,6 +1,6 @@
 ### Realtime Stock Analytics – Project Wiki
 
-Welcome to the documentation for the Realtime Stock Dashboard, an end‑to‑end analytics solution built in Microsoft Fabric.
+Welcome to the documentation for the near realtime stock dashboard, an end‑to‑end analytics solution built in Microsoft Fabric.
 This Wiki provides a deep technical overview of the architecture, pipelines, transformations, data quality checks, and reporting components that make up the project.
 
 **Contents**
