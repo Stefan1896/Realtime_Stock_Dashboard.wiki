@@ -1,4 +1,4 @@
-### 3.1 silver_stock_daily
+## 3.1 silver_stock_daily
 
 **Purpose**
 Transform raw daily data into a clean, deduplicated, analytics‑ready table.
@@ -15,7 +15,7 @@ Transform raw daily data into a clean, deduplicated, analytics‑ready table.
 
 silver_stock_daily
 
-### 3.2 silver_stock_minutes
+## 3.2 silver_stock_minutes
 
 **Purpose**
 
