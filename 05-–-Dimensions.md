@@ -1,4 +1,4 @@
-### 5.1 dim_date
+## 5.1 dim_date
 
 **Purpose**
 
@@ -14,7 +14,7 @@ Provide a complete date dimension with incremental updates.
 
 - Weekend flag
 
-### 5.2 dim_ticker
+## 5.2 dim_ticker
 
 **Purpose**
 
@@ -26,7 +26,7 @@ Static reference table for ticker metadata.
 
 - Company name
 
-### 5.3 dim_trading_minutes
+## 5.3 dim_trading_minutes
 
 **Purpose**
 
