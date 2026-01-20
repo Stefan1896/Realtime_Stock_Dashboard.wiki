@@ -1,4 +1,4 @@
-### 4.1 gold_stock_daily_indicators
+## 4.1 gold_stock_daily_indicators
 
 **Purpose**
 
@@ -26,7 +26,7 @@ Compute daily technical indicators.
 
 gold_stock_daily_indicators
 
-### 4.2 gold_stock_minutes_indicators
+## 4.2 gold_stock_minutes_indicators
 
 **Purpose**
 
@@ -49,7 +49,7 @@ Compute intraday technical indicators.
 
 gold_stock_minutes_indicators
 
-### 4.3 gold_stock_daily_aggregated_from_minutes
+## 4.3 gold_stock_daily_aggregated_from_minutes
 
 **Purpose**
 
@@ -73,7 +73,7 @@ Aggregate minute‑level data into daily metrics.
 
 gold_stock_daily_aggregated_from_minutes
 
-### 4.4 gold_stock_trend_signals
+## 4.4 gold_stock_trend_signals
 
 **Purpose**
 
