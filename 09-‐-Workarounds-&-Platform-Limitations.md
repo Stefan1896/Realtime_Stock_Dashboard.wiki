@@ -38,10 +38,13 @@ A JSON configuration file stored in the Lakehouse:
 
 - Each stage then has the following notebook with the according lakehouse as data source:
 
-   config_path = "Files/Data Pipeline Parameters.json"
-   raw_lines = spark.read.text(config_path).collect()
-   raw_json = "\n".join([row['value'] for row in raw_lines])
-   config = json.loads(raw_json)
+```python
+config_path = "Files/Data Pipeline Parameters.json"
+raw_lines = spark.read.text(config_path).collect()
+raw_json = "\n".join([row['value'] for row in raw_lines])
+config = json.loads(raw_json)
+```
+
 
 This enables:
 
