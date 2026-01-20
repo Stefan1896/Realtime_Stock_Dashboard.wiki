@@ -3,16 +3,14 @@
 The solution follows a classic Bronze → Silver → Gold Lakehouse pattern:
 
 - Bronze Layer  
-Raw ingestion from external sources (yfinance).
-Schema‑flexible, idempotent via MERGE for minute-level stock data and full‑overwrite ingestion for daily stock data to ensure consistent adjusted Close values across the entire historical time series.
+Raw ingestion from external sources (yfinance). Schema-flexible ingestion with idempotent MERGE logic for minute-level data, and full-overwrite ingestion for daily data to ensure consistent Adjusted Close values across the entire historical time series.
 
 - Silver Layer  
-Cleaned, standardized, deduplicated data.
-Schema normalization and timestamp alignment.
+Cleaned, standardized, and deduplicated datasets with enforced schema consistency and aligned timestamps. Ensures deterministic, analytics-ready 
+inputs for downstream transformations.
 
 - Gold Layer  
-Analytics‑ready features, indicators, trend signals, and aggregations.
-Optimized for Power BI Direct Lake.
+Feature-rich, analytics-ready tables containing indicators, trend signals, and aggregations. Fully optimized for Power BI Direct Lake performance.
 
 - Dimensions  
 Slowly growing, stable reference tables (date, ticker, trading minutes).
