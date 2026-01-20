@@ -50,7 +50,6 @@ This enables:
 - stage‑specific tickers
 
 - stage‑specific date ranges
-
 - stage‑specific Lakehouse connections
 
 **Why this works**
@@ -60,22 +59,5 @@ So each environment keeps its own parameter file.
 
 ## 2. Semantic Model Data Source Rules
 
-Deployment Pipelines only allow data source rules for semantic models that originate from an SQL Endpoint.
+Deployment Pipelines only allow data source rules for semantic models that originate from an SQL Endpoint. If created within the workspace, data source rules can not be changed. 
 
-### 3. Incremental Dimension Tables
-
-**Problem**
-
-Fabric does not provide built‑in surrogate key generation or dimension management.
-
-**Workaround**
-
-Custom logic was implemented:
-
-* anti‑join for dim_date
-
-* row_number() for dim_trading_minutes
-
-* manual overwrite for dim_ticker
-
-This ensures stable, reproducible dimension tables.
