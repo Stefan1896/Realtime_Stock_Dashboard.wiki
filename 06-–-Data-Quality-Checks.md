@@ -1,4 +1,4 @@
-### Checks Implemented
+**Checks Implemented**
 
 - Row count validation
 
