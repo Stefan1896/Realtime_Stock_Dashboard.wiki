@@ -1,4 +1,4 @@
-### Overview
+## Overview
 
 Microsoft Fabric is a rapidly evolving platform, and certain features are still limited or not yet supported.
 This project required several engineering workarounds to ensure a stable Dev → Test → Prod workflow, especially around:
@@ -10,7 +10,7 @@ This project required several engineering workarounds to ensure a stable Dev →
 
 This page documents the most important workarounds implemented in the project.
 
-### 1. Stage‑Specific Parameters in Notebooks
+## 1. Stage‑Specific Parameters in Notebooks
 
 **Problem**
 
@@ -45,7 +45,6 @@ raw_json = "\n".join([row['value'] for row in raw_lines])
 config = json.loads(raw_json)
 ```
 
-
 This enables:
 
 - stage‑specific tickers
@@ -59,37 +58,9 @@ This enables:
 Deployment Pipelines do not overwrite files inside the Lakehouse unless explicitly configured.
 So each environment keeps its own parameter file.
 
-This effectively simulates:
-
-✔ environment variables
-✔ parameter injection
-✔ configuration‑as‑data
-
-### 2. Semantic Model Data Source Rules
-
-**Problem**
+## 2. Semantic Model Data Source Rules
 
 Deployment Pipelines only allow data source rules for semantic models that originate from an SQL Endpoint.
-
-But Direct Lake models created from a Lakehouse:
-
-- do not expose a data source
-
-- cannot be parameterized
-
-- cannot be modified via deployment rules
-
-Workaround
-The semantic model was designed to:
-
-use Lakehouse shortcuts
-
-rely on consistent table names across environments
-
-avoid environment‑specific data source bindings
-
-This ensures the model works identically in all stages without requiring deployment rules.
-
 
 ### 3. Incremental Dimension Tables
 
