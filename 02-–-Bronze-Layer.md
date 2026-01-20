@@ -1,10 +1,10 @@
-### 2.1 Minute Ingestion (01_fetch_minute_stock_data)
+## 2.1 Minute Ingestion (01_fetch_minute_stock_data)
 
-**Purpose**
+### Purpose
 
 Fetch 1‑minute intraday stock data for selected tickers and load it into the Bronze Delta table.
 
-**Key Features**
+### Key Features
 
 - Multi‑ticker ingestion via yfinance  
 Efficiently retrieves intraday data for multiple tickers in a single run.
