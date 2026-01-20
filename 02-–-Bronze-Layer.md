@@ -1,10 +1,10 @@
 ## 2.1 Minute Ingestion (01_fetch_minute_stock_data)
 
-### Purpose
+**Purpose**
 
 Fetch 1‑minute intraday stock data for selected tickers and load it into the Bronze Delta table.
 
-### Key Features
+**Key Features**
 
 - **Multi‑ticker ingestion via yfinance**  
 Efficiently retrieves intraday data for multiple tickers in a single run.
@@ -18,17 +18,17 @@ Ensures each minute‑level observation is stored exactly once. Prevents duplica
 - **Stage‑aware ticker selection (Dev/Test/Prod)**  
 Controls data volume and runtime by adjusting ticker lists and date ranges per environment.
 
-### Output
+**Output**
 
 bronze_stock_minutes (Delta)
 
 ## 2.2 Daily Ingestion (02_fetch_daily_stock_data)
 
-### Purpose
+**Purpose**
 
 Load daily historical stock data from 2011 onward, ensuring consistent adjustment factors across the entire time series.
 
-### Key Features
+**Key Features**
 
 - **Stage‑based date range selection**  
 Dynamically adjusts the historical window based on environment (Dev/Test/Prod) to optimize performance.
@@ -42,6 +42,6 @@ Rebuilds the entire daily dataset on each run. Required because Adjusted Close v
 - **Consistent schema across tickers**  
 Ensures uniform column structure for all symbols, simplifying downstream Silver transformations.
 
-### Output
+**Output**
 
 bronze_stock_daily (Delta)
