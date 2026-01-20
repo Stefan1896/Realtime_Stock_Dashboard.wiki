@@ -32,16 +32,16 @@ Without a workaround, all environments would run with the same configuration, wh
 
 A JSON configuration file stored in the Lakehouse:
 
-Files/Data Pipeline Parameters.json
+- Files/Data Pipeline Parameters.json
 
-Each environment contains this file, saved in a lakehouse named according to the stage.
+- Each environment contains this file, saved in a lakehouse named according to the stage.
 
-Each stage then has the following notebook with the according lakehouse as data source:
+- Each stage then has the following notebook with the according lakehouse as data source:
 
-config_path = "Files/Data Pipeline Parameters.json"
-raw_lines = spark.read.text(config_path).collect()
-raw_json = "\n".join([row['value'] for row in raw_lines])
-config = json.loads(raw_json)
+   config_path = "Files/Data Pipeline Parameters.json"
+   raw_lines = spark.read.text(config_path).collect()
+   raw_json = "\n".join([row['value'] for row in raw_lines])
+   config = json.loads(raw_json)
 
 This enables:
 
