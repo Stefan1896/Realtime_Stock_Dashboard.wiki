@@ -2,10 +2,10 @@
 
 The solution follows a classic Bronze → Silver → Gold Lakehouse pattern:
 
-- **Bronze Layer** 
+- **Bronze Layer**   
 Raw ingestion from external sources (yfinance). Schema-flexible ingestion with idempotent MERGE logic for minute-level data, and full-overwrite ingestion for daily data to ensure consistent Adjusted Close values across the entire historical time series.
 
-- **Silver Layer**
+- **Silver Layer**  
 Cleaned, standardized, and deduplicated datasets with enforced schema consistency and aligned timestamps. Ensures deterministic, analytics-ready 
 inputs for downstream transformations.
 
