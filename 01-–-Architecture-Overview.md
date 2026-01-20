@@ -4,7 +4,7 @@ The solution follows a classic Bronze → Silver → Gold Lakehouse pattern:
 
 - Bronze Layer  
 Raw ingestion from external sources (yfinance).
-Append‑only, schema‑flexible, idempotent via MERGE.
+Schema‑flexible, idempotent via MERGE for minute-level stock data and full‑overwrite ingestion for daily stock data to ensure consistent adjusted Close values across the entire historical time series.
 
 - Silver Layer  
 Cleaned, standardized, deduplicated data.
