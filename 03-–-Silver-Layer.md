@@ -9,8 +9,6 @@ Transform raw daily data into a clean, deduplicated, analytics‑ready table.
 
 - Cast numeric fields
 
-- Deduplicate (ticker, date)
-
 - Add ingestion timestamp
 
 **Output**
