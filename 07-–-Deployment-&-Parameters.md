@@ -1,7 +1,6 @@
 **Purpose**
 
 Enable Dev → Test → Prod promotion while ensuring each environment uses the correct configuration (tickers, date ranges, Lakehouse connections). Because Fabric notebooks do not currently support parameterization of notebooks through Deployment Pipelines, a lightweight workaround is used to inject environment‑specific settings.
-##
 
 ### Mechanism
 
@@ -16,7 +15,7 @@ Each stage has its own Lakehouse:
 - **PROD**
 
 These Lakehouses are not promoted between stages. Each one contains its own configuration file.
-
+##
 **2. JSON Parameter File Inside Each Lakehouse**
 
 Every Lakehouse stores a small JSON file:
@@ -28,7 +27,7 @@ Every Lakehouse stores a small JSON file:
 }
 
 Only the Stage value differs between environments. This file acts as the source of truth for the notebook to determine where it is running.
-
+##
 **3. Notebook Reads the JSON File at Runtime**
 
 At the top of each notebook:
@@ -38,7 +37,7 @@ At the top of each notebook:
 - The Stage value is extracted
 
 - The notebook adjusts its behavior accordingly
-
+##
 **4. Stage‑Specific Logic Inside the Notebook**
 
 Based on the stage value, the notebook applies:
@@ -66,7 +65,7 @@ Based on the stage value, the notebook applies:
    - No cross‑environment dependencies
 
 This keeps development fast, testing representative, and production complete.
-
+##
 **Deployment Pipeline**
 
 The Deployment Pipeline promotes:
