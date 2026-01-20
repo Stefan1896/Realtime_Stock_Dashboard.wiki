@@ -4,8 +4,6 @@ Enable Dev → Test → Prod promotion while ensuring each environment uses the 
 
 <hr style="border:0; border-top:1px dotted #ccc; width:10%; margin:auto;">
 
-
-
 ### Mechanism
 
 **1. Environment‑Specific Lakehouses**
