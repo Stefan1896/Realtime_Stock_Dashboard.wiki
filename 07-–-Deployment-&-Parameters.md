@@ -1,7 +1,7 @@
 **Purpose**
 
 Enable Dev → Test → Prod promotion while ensuring each environment uses the correct configuration (tickers, date ranges, Lakehouse connections). Because Fabric notebooks do not currently support parameterization of notebooks through Deployment Pipelines, a lightweight workaround is used to inject environment‑specific settings.
-<hr style="width:40%; margin:auto;">
+
 ### Mechanism
 
 **1. Environment‑Specific Lakehouses**
