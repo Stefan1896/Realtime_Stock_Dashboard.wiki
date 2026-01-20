@@ -26,17 +26,21 @@ bronze_stock_minutes (Delta)
 
 **Purpose**
 
-Load daily historical stock data from 2011 onward.
+Load daily historical stock data from 2011 onward, ensuring consistent adjustment factors across the entire time series.
 
 **Key Features**
 
-- Stage‑based date range selection
+- Stage‑based date range selection  
+Dynamically adjusts the historical window based on environment (Dev/Test/Prod) to optimize performance.
 
-- Flattening of multi‑index columns
+- Flattening of multi‑index columns  
+Converts yfinance’s multi‑level column structure into a unified schema.
 
-- Full refresh (overwrite) for stable daily data
+- Full refresh (overwrite) ingestion  
+Rebuilds the entire daily dataset on each run. Required because Adjusted Close values depend on the full historical series — append‑only ingestion would produce inconsistent adjusted prices.
 
-- Consistent schema across tickers
+- Consistent schema across tickers  
+Ensures uniform column structure for all symbols, simplifying downstream Silver transformations.
 
 **Output**
 
