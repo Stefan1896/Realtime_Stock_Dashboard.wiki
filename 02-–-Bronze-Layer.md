@@ -6,13 +6,17 @@ Fetch 1‑minute intraday stock data for selected tickers and load it into the B
 
 **Key Features**
 
-- Multi‑ticker ingestion via yfinance
+- Multi‑ticker ingestion via yfinance  
+Efficiently retrieves intraday data for multiple tickers in a single run.
 
-- Flattening of multi‑index structures
+- Flattening of multi‑index structures  
+Normalizes yfinance’s nested column format into a clean tabular schema
 
-- Idempotent MERGE on (ticker, Datetime)
+- Idempotent MERGE on (ticker, Datetime)  
+Ensures each minute‑level observation is stored exactly once. Prevents duplicates and supports safe re‑runs without altering existing data
 
-- Stage‑aware ticker selection (Dev/Test/Prod)
+- Stage‑aware ticker selection (Dev/Test/Prod)  
+Controls data volume and runtime by adjusting ticker lists and date ranges per environment.
 
 **Output**
 
